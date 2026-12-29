@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/RolandK.BackgroundLoops.Tests/RolandK.BackgroundLoops.Tests.csproj" />
+  <Project Path="src/RolandK.BackgroundLoops/RolandK.BackgroundLoops.csproj" />
+</Solution>
